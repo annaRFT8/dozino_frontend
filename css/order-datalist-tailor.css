@@ -1,0 +1,551 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Gandom';
+    src: url('../font/gandom-font-v0.5.1/Gandom.eot');
+    src: url('../font/gandom-font-v0.5.1/Gandom.eot?#iefix') format('embedded-opentype'),
+        url('../font/gandom-font-v0.5.1/Gandom.woff') format('woff'),
+        url('../font/gandom-font-v0.5.1/gandom.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: Gandom, Vazirmatn, Tahoma, sans-serif;
+    background: #fafafa;
+    color: #222;
+    direction: rtl;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    font-family: Gandom, Tahoma, sans-serif !important;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+/* ===== HEADER ===== */
+header.topbar {
+    height: 90px;
+    background: #000000;
+    color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 80px;
+    border-radius: 0 0 10px 10px;
+    position: relative;
+}
+
+header.topbar nav {
+    position: absolute;
+    right: 80px;
+}
+
+header.topbar nav ul {
+    display: flex;
+    gap: 35px;
+}
+
+header.topbar nav a {
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    transition: .3s;
+}
+
+header.topbar nav a:hover {
+    color: #c9a86a;
+}
+
+header.topbar nav a.active {
+    color: #c9a86a;
+    border-bottom: 2px solid #c9a86a;
+    padding-bottom: 4px;
+}
+
+header.topbar .logo {
+    font-size: 38px;
+    color: #c9a86a;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+header.topbar .header-icons {
+    position: absolute;
+    left: 80px;
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+
+header.topbar .header-icons a {
+    color: white;
+    transition: .3s;
+}
+
+header.topbar .header-icons a:hover {
+    color: #c9a86a;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+}
+
+/* ===== ORDER HEADER ===== */
+.order-header {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px 28px;
+    box-shadow: 0 0 20px rgba(201, 168, 106, 0.08);
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.order-header .back-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.order-header .back-section .back-arrow {
+    font-size: 22px;
+    color: #c9a86a;
+    cursor: pointer;
+    transition: 0.3s;
+    padding: 6px 10px;
+    border-radius: 10px;
+}
+
+.order-header .back-section .back-arrow:hover {
+    background: #f5efe5;
+    transform: translateX(-4px);
+}
+
+.order-header .back-section .order-number {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e1e1e;
+    font-family: 'Courier New', monospace;
+    letter-spacing: 1px;
+    background: #f5efe5;
+    padding: 4px 18px;
+    border-radius: 30px;
+}
+
+.order-header .order-date {
+    font-size: 15px;
+    color: #7a7267;
+}
+
+.order-header .order-date i {
+    color: #c9a86a;
+    margin-left: 6px;
+}
+
+/* ===== ORDER TABLE ===== */
+.order-table-wrapper {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px 24px 28px;
+    box-shadow: 0 0 20px rgba(201, 168, 106, 0.08);
+    border: 1px solid #f0ebe5;
+    overflow-x: auto;
+    margin-bottom: 25px;
+}
+
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    min-width: 680px;
+}
+
+.order-table thead th {
+    text-align: right;
+    padding: 14px 12px;
+    border-bottom: 2px solid #f0ebe5;
+    color: #7a7267;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+.order-table tbody td {
+    padding: 16px 12px;
+    border-bottom: 1px solid #f0ebe5;
+    vertical-align: middle;
+}
+
+.order-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.order-table tbody tr:hover {
+    background: #faf8f6;
+}
+
+.order-table .img-box {
+    width: 55px;
+    height: 55px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #f5efe5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.order-table .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.order-table .product-name {
+    font-weight: 500;
+    color: #1e1e1e;
+}
+
+.order-table .color-dot {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid #eae5de;
+    vertical-align: middle;
+    margin-left: 6px;
+}
+
+.order-table .color-name {
+    font-size: 13px;
+    color: #5b5b6a;
+    vertical-align: middle;
+}
+
+.order-table .action-link {
+    color: #c9a86a;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    padding: 4px 12px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.order-table .action-link:hover {
+    background: #f5efe5;
+    color: #b38f55;
+}
+
+.order-table .ready-status {
+    color: #1f6e3a;
+    background: #e0f0e3;
+    padding: 4px 16px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 13px;
+    display: inline-block;
+}
+
+.order-table .custom-badge {
+    color: #8a6d2b;
+    background: #fff3db;
+    padding: 4px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* ===== STATUS FOOTER ===== */
+.status-footer {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 24px 28px;
+    box-shadow: 0 0 20px rgba(201, 168, 106, 0.08);
+    border: 1px solid #f0ebe5;
+}
+
+.status-footer .status-label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2c2c2c;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.status-footer .status-label i {
+    color: #c9a86a;
+    margin-left: 8px;
+}
+
+.status-footer .buttons-group {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.status-footer .btn-status {
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    background: #f7f6fb;
+    color: #5b5b6a;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.status-footer .btn-status:hover {
+    background: #f0ebe5;
+    transform: translateY(-2px);
+}
+
+.status-footer .btn-status.active {
+    background: #c9a86a;
+    color: white;
+    border-color: #c9a86a;
+    box-shadow: 0 4px 15px rgba(201, 168, 106, 0.3);
+}
+
+/* وضعیت‌های سه‌گانه */
+.status-footer .btn-status.status-reject {
+    background: #fde8e8;
+    color: #a94442;
+    border-color: #fde8e8;
+}
+
+.status-footer .btn-status.status-reject.active {
+    background: #e74c3c;
+    color: white;
+    border-color: #e74c3c;
+}
+
+.status-footer .btn-status.status-accept {
+    background: #fff3db;
+    color: #8a6d2b;
+    border-color: #fff3db;
+}
+
+.status-footer .btn-status.status-accept.active {
+    background: #f39c12;
+    color: white;
+    border-color: #f39c12;
+}
+
+.status-footer .btn-status.status-sent {
+    background: #e3f0ff;
+    color: #1a5c9e;
+    border-color: #e3f0ff;
+}
+
+.status-footer .btn-status.status-sent.active {
+    background: #3498db;
+    color: white;
+    border-color: #3498db;
+}
+
+.status-footer .divider {
+    height: 1px;
+    background: #f0ebe5;
+    margin: 16px 0 18px;
+}
+
+.status-footer .submit-row {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.status-footer .btn-submit {
+    padding: 12px 40px;
+    background: linear-gradient(135deg, #c9a86a, #b38f55);
+    color: white;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(201, 168, 106, 0.3);
+    transition: 0.3s;
+}
+
+.status-footer .btn-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(201, 168, 106, 0.4);
+}
+
+.status-footer .btn-submit i {
+    margin-left: 8px;
+}
+
+/* ===== TOAST ===== */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: #1e1e1e;
+    color: #fff;
+    padding: 14px 32px;
+    border-radius: 60px;
+    font-size: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    opacity: 0;
+    transition: opacity 0.3s, transform 0.3s;
+    pointer-events: none;
+    z-index: 999;
+    font-family: Gandom, Tahoma, sans-serif;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    header.topbar {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        gap: 20px;
+        position: relative;
+    }
+
+    header.topbar nav {
+        position: static;
+    }
+
+    header.topbar .header-icons {
+        position: static;
+    }
+
+    header.topbar nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 20px 16px 40px;
+    }
+
+    .order-header {
+        padding: 16px 20px;
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .order-header .back-section {
+        justify-content: center;
+    }
+
+    .order-header .order-number {
+        font-size: 20px;
+    }
+
+    .order-table-wrapper {
+        padding: 16px;
+    }
+
+    .order-table {
+        font-size: 13px;
+        min-width: 580px;
+    }
+
+    .order-table thead th,
+    .order-table tbody td {
+        padding: 10px 8px;
+    }
+
+    .order-table .img-box {
+        width: 42px;
+        height: 42px;
+    }
+
+    .status-footer {
+        padding: 20px;
+    }
+
+    .status-footer .buttons-group {
+        justify-content: center;
+    }
+
+    .status-footer .btn-status {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+
+    .status-footer .submit-row {
+        justify-content: center;
+    }
+
+    .status-footer .btn-submit {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header.topbar .logo {
+        font-size: 28px;
+    }
+
+    header.topbar nav ul {
+        gap: 15px;
+    }
+
+    header.topbar nav a {
+        font-size: 14px;
+    }
+
+    .order-header .order-number {
+        font-size: 17px;
+        padding: 3px 12px;
+    }
+
+    .order-table {
+        font-size: 12px;
+        min-width: 460px;
+    }
+
+    .order-table thead th,
+    .order-table tbody td {
+        padding: 8px 6px;
+    }
+
+    .order-table .img-box {
+        width: 35px;
+        height: 35px;
+    }
+
+    .order-table .color-dot {
+        width: 14px;
+        height: 14px;
+    }
+
+    .status-footer .btn-status {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+}
